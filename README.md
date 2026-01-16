@@ -32,7 +32,7 @@ HTML Storyboard Output<br>
 
 ## ⚙️ Setup Instructions
 ### 1️⃣ Clone the Repository  
-git clone <your-github-repo-url>  
+git clone https://github.com/chiragkumaaar/pitch-visualizer.git   
 cd pitch-visualizer
 
 ### 2️⃣ Create and Activate Virtual Environment  
